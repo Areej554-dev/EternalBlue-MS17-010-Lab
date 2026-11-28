@@ -2,7 +2,7 @@
 
 **Cybersecurity Lab | TryHackMe – Blue Room**
 
-A hands-on cybersecurity project focused on vulnerability assessment, controlled exploitation, SMB traffic analysis, detection engineering, and remediation of the EternalBlue vulnerability.
+A hands-on cybersecurity project focused on vulnerability assessment, controlled exploitation, SMB traffic analysis and detection engineering of the EternalBlue vulnerability.
 
 ---
 
@@ -20,7 +20,6 @@ The practical combines offensive security techniques with defensive analysis to 
 - Examine post-exploitation access and privilege context.
 - Analyze SMB traffic using Wireshark.
 - Develop a basic Suricata detection rule.
-- Document remediation and verification strategies.
 
 ## 3. Tools Used
 
@@ -45,9 +44,6 @@ Analyzed SMB and SMB2 negotiation, session setup, IPC$ activity, and NT Transact
 ### D. Detection Engineering
 Developed a proposed Suricata rule to alert on SMBv1 NT Transaction activity and considered potential false-positive scenarios.
 
-### E. Remediation Planning
-Documented security measures including MS17-010 patching, disabling SMBv1 where unnecessary, and restricting TCP port 445 to trusted networks.
-
 ## 5. Key Learnings
 
 - Understanding SMBv1 security risks.
@@ -55,11 +51,10 @@ Documented security measures including MS17-010 patching, disabling SMBv1 where 
 - Understanding the impact of successful exploitation.
 - Identifying suspicious SMB network activity.
 - Developing basic intrusion detection logic.
-- Applying vulnerability remediation and verification practices.
 
 ## 6. Project Report
 
-The accompanying report contains detailed methodology, screenshots, vulnerability assessment results, exploitation evidence, Wireshark analysis, the proposed Suricata rule, and remediation recommendations.
+The accompanying report contains detailed methodology, screenshots, vulnerability assessment results, exploitation evidence, Wireshark analysis and Suricata rule.
 
 ## 7. Disclaimer
 
@@ -71,4 +66,4 @@ No unauthorized systems or networks were tested.
 
 **Platform:** TryHackMe  
 **Room:** Blue  
-**Focus Areas:** Ethical Hacking | Vulnerability Assessment | Network Security | Detection Engineering | Remediation
+**Focus Areas:** Ethical Hacking | Vulnerability Assessment | Network Security | Detection Engineering
